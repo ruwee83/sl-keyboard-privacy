@@ -1,11 +1,11 @@
 # Sinhala Keyboard: Privacy Policy
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 Sinhala Keyboard ("the app") is a Sinhala, Singlish and English keyboard for Android, developed by Ruwan Senanayaka. This policy explains what the app does with your information.
 
-## 1. The app has no internet access
-The app does not request the Android INTERNET permission. It cannot connect to the internet by itself, so it cannot send what you type to us or to anyone else. It contains no ads, no analytics and no tracking.
+## 1. Internet use: update check only
+The app asks for the Android INTERNET permission for one purpose only: to check whether a newer version of the app is available. About once a day (and when you tap "Check for updates") it downloads one tiny text file, `version.txt`, from the developer's page on GitHub Pages (ruwee83.github.io). **Nothing you type, no personal data and no device identifiers are sent.** As with any web request, the hosting server (GitHub) can see your IP address. You can turn the automatic check off in Settings. The app contains no ads, no analytics and no tracking.
 
 ## 2. What stays on your phone
 - What you type is processed on your device only.
@@ -20,7 +20,7 @@ The app does not request the Android INTERNET permission. It cannot connect to t
 - **Send feedback:** opens your email app. Nothing is sent unless you press send.
 
 ## 4. Permissions
-The app does not request access to your contacts, location, camera, microphone, files or the internet.
+The app requests the INTERNET permission only for the update check described above. It does not request access to your contacts, location, camera, microphone or files.
 
 ## 5. Children
 The app is not directed at children under 13 and does not knowingly collect information from anyone.
