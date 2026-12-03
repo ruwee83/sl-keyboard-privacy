@@ -33,4 +33,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## 8. Contact
 Ruwan Senanayaka:  
-[Ruwansenanayaka63@gmail.com]
+[ Ruwansenanayaka63@gmail.com ]
