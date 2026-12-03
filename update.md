@@ -7,7 +7,7 @@ The app reads the number in `version.txt` (same folder). It must equal the app's
 If the version number shown in the app (Settings → About) is lower than the number above, a newer version is available.
 
 ## Download the latest version
-Get the newest APK here:[⬇ Download SinhalaKeyboard.apk]  (https://github.com/ruwee83/sl-keyboard-privacy/releases/download/v1.4/SinhalaKeyboard.apk)
+Get the newest APK here:[⬇ Download SinhalaKeyboard.apk]  ( https://github.com/ruwee83/sl-keyboard-privacy/releases/download/v1.4/SinhalaKeyboard.apk )
 
 Install it over the old one. Your words, clipboard pins, snippets, themes and Pro unlock are kept, as long as you install the file I shared (it is signed with the same key).
 
