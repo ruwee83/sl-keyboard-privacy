@@ -19,6 +19,6 @@ Install it over the old one. Your words, clipboard pins, snippets, themes and Pr
 - Key long-press (accents, numbers, punctuation)
 - Auto-correct for English and next-word prediction
 - Missing letters ෂ and ඈ added, number keypad for OTP fields
-What's new ලැයිස්තුවට: Key vibration/sound, One-handed mode, more English next-word suggestions.
+- What's new ලැයිස්තුවට: Key vibration/sound, One-handed mode, more English next-word suggestions.
 ---
 Back to the [privacy policy](./).
