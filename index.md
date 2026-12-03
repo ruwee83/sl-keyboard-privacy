@@ -32,4 +32,5 @@ You can delete your learned words, clipboard items and snippets inside the app. 
 If this policy changes, the new version will be posted on this page with a new date.
 
 ## 8. Contact
-Ruwan Senanayaka: Ruwansenanayaka63@gmail.com
+Ruwan Senanayaka:  
+[Ruwansenanayaka63@gmail.com]
