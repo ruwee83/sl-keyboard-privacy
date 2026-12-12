@@ -1,13 +1,13 @@
 # Sinhala Keyboard: Updates
 
-**Latest version: 1.5** (updated 3 December 2026)
+**Latest version: 1.6** (updated 12 December 2026)
 
 The app reads the number in `version.txt` (same folder). It must equal the app's versionCode. When it is higher than the installed version, the keyboard shows a "🆕 Update" button.
 
 If the version number shown in the app (Settings → About) is lower than the number above, a newer version is available.
 
 ## Download the latest version
-Get the newest APK here:[⬇ Download SinhalaKeyboard.apk] (https://github.com/ruwee83/sl-keyboard-privacy/releases/download/v1.4/SinhalaKeyboard.apk)
+Get the newest APK here:(https://github.com/ruwee83/sl-keyboard-privacy/releases/download/v1.4/SinhalaKeyboard.apk)
 
 Install it over the old one. Your words, clipboard pins, snippets, themes and Pro unlock are kept, as long as you install the file I shared (it is signed with the same key).
 
@@ -20,5 +20,12 @@ Install it over the old one. Your words, clipboard pins, snippets, themes and Pr
 - Auto-correct for English and next-word prediction
 - Missing letters ෂ and ඈ added, number keypad for OTP fields
 - Key vibration/sound, One-handed mode, more English next-word suggestions.
+- ◦ Word chips: ලග්න වැනි වචන වලට විකල්ප (ඥ → ග්න)
+  ◦ "අක" වෙනම chip එකක්
+  ◦ AI / Apps: ChatGPT, Gemini, Claude, DeepSeek වලට කෙලින්ම යැවීම
+  ◦ අලුත් Settings page සහ Snippets
+  ◦ එක අත් මාදිලිය, vibration, sound
+  
+  
 ---
 Back to the [privacy policy](./).
