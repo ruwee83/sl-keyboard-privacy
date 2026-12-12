@@ -5,7 +5,7 @@ Last updated: 1 December 2026
 Sinhala Keyboard ("the app") is a Sinhala, Singlish and English keyboard for Android, developed by Ruwan Senanayaka. This policy explains what the app does with your information.
 
 ## 1. Internet use: update check only
-The app asks for the Android INTERNET permission for one purpose only: to check whether a newer version of the app is available. About once a day (and when you tap "Check for updates") it downloads one tiny text file, `version.txt`, from the developer's page on GitHub Pages (ruwee83.github.io). **Nothing you type, no personal data and no device identifiers are sent.** As with any web request, the hosting server (GitHub) can see your IP address. You can turn the automatic check off in Settings. The app contains no ads, no analytics and no tracking.
+The app asks for the Android INTERNET permission for one purpose only: to check whether a newer version of the app is available. About every few hours (and when you tap "Check for updates") it downloads one tiny text file, `version.txt`, from the developer's page on GitHub Pages (ruwee83.github.io). **Nothing you type, no personal data and no device identifiers are sent.** As with any web request, the hosting server (GitHub) can see your IP address. You can turn the automatic check off in Settings. The app contains no ads, no analytics and no tracking.
 
 ## 2. What stays on your phone
 - What you type is processed on your device only.
@@ -32,5 +32,4 @@ You can delete your learned words, clipboard items and snippets inside the app. 
 If this policy changes, the new version will be posted on this page with a new date.
 
 ## 8. Contact
-Ruwan Senanayaka:  
-[ Ruwansenanayaka63@gmail.com ]
+Ruwan Senanayaka: Ruwansenanayaka63@gmail.com
