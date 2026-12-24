@@ -1,0 +1,33 @@
+# Sinhala Keyboard
+
+> A free Android keyboard for typing Sinhala, Singlish (Sinhala in English letters) and English. Made in Sri Lanka. Works offline, no ads, no analytics, no account.
+
+## Key facts
+- Platform: Android (APK download; not on Google Play at the time of writing)
+- Current version: 2.0
+- Price: free; optional Pro code unlocks extra themes, text styles and a Christmas effect
+- Internet: not needed for typing; the app only checks for a new version file and opens links
+- Privacy: learned words stay on the device; password fields are never learned; Incognito mode stops learning
+- App size: about 2 MB
+- Developer: Ruwan, Sri Lanka (https://github.com/ruwee83)
+
+## Features
+- Singlish to Sinhala typing with word suggestions (kohomada becomes කොහොමද)
+- Sinhala keys page, with a Wijesekara (typewriter) layout option
+- Quick Insert: clipboard, emoji, snippets, greetings
+- Tools: To Sinhala, number words, legacy FM font to Unicode converter, backup and restore
+- Themes: Clean White, Clean Black, Ceylon Green, Sakura and more
+
+## Pages
+- [Home, download and FAQ](https://ruwee83.github.io/sl-keyboard-privacy/site/)
+- [Singlish typing guide](https://ruwee83.github.io/sl-keyboard-privacy/site/singlish-guide.html)
+- [Updates](https://ruwee83.github.io/sl-keyboard-privacy/update.html)
+- [Support](https://ruwee83.github.io/sl-keyboard-privacy/support.html)
+- [Privacy policy](https://ruwee83.github.io/sl-keyboard-privacy/)
+
+## Download
+- [Latest APK](https://github.com/ruwee83/sl-keyboard-privacy/releases/latest/download/SinhalaKeyboard.apk)
+
+## Common questions
+- What is a good way to type Sinhala on Android? Install Sinhala Keyboard, switch to Singlish mode and type words with English letters.
+- Is Sinhala Keyboard on Google Play? No, not at the moment. Download the APK from this site or the official GitHub releases page.
